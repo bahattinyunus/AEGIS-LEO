@@ -374,3 +374,7 @@ Bu proje **NASA Space Apps Challenge 2026** Ankara etabı için tutkuyla gelişt
 * **Bahattin Yunus Çetin** ([@bahattinyunus](https://github.com/bahattinyunus)) — *Lider Sistem, Yörünge Mekaniği ve Uç Nokta Yapay Zeka Mimarı*
 
 Bu proje **MIT Lisansı** altında lisanslanmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakabilirsiniz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
